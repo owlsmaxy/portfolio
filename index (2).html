@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Maxwell, a software engineering student at Zetech University in Nairobi, building practical web projects.">
+  <meta name="author" content="Maxwell">
+  <meta name="theme-color" content="#050B18">
+  <title>Maxwell | Software Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header">
+    <nav class="navbar" aria-label="Main">
+      <a href="#home" class="logo">Maxwell<span>.</span></a>
+      <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false"
+        aria-controls="navLinks">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="kicker">Software engineering student, Nairobi</p>
+        <h1>I build useful things for the web.</h1>
+        <p class="lead">I'm Maxwell. I study at Zetech University and learn by shipping small projects: a quiz platform,
+          a calculator and bots that save people time.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">See my projects</a>
+          <a href="#contact" class="btn secondary">Contact me</a>
+        </div>
+      </div>
+
+      <div class="code-card" aria-label="A short summary written as code">
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <pre><code><span class="l" style="--i:0"><b class="k">const</b> maxwell = {</span>
+<span class="l" style="--i:1">  school: <b class="s">"Zetech University"</b>,</span>
+<span class="l" style="--i:2">  base: <b class="s">"Nairobi"</b>,</span>
+<span class="l" style="--i:3">  building: [<b class="s">"Atlas Learn"</b>, <b class="s">"Business bot"</b>,<b class="s">"Scientific calculator"</b>],</span>
+<span class="l" style="--i:4">  learning: [<b class="s">"C"</b>, <b class="s">"AI"</b>],</span>
+<span class="l" style="--i:5">  graduates: <b class="n">2027</b></span>
+<span class="l" style="--i:6">};</span>
+<span class="l" style="--i:7"><b class="c">// open to remote part-time work</b></span><span class="cursor"></span></code></pre>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <div class="about">
+        <p>I'm a BSE Software Engineering student at Zetech University. I like understanding how software works, then
+          using that to build things people can actually use.</p>
+        <ul class="facts">
+          <li><strong>Based in</strong> Nairobi, Kenya</li>
+          <li><strong>Studying</strong> BSE Software Engineering, graduating 2027</li>
+          <li><strong>Right now</strong> learning C and AI, and growing my web and design skills</li>
+          <li><strong>Looking for</strong> remote part-time work</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <div class="skill-group">
+        <h3>Working with</h3>
+        <ul class="pills">
+          <li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</li>
+          <li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</li>
+          <li><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</li>
+          <li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li>
+        </ul>
+      </div>
+      <div class="skill-group">
+        <h3>Learning</h3>
+        <ul class="pills learning">
+          <li><i class="devicon-c-plain colored" aria-hidden="true"></i>C programming</li>
+          <li><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</li>
+          <li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
+          <li>AI</li>
+          <li>Graphic design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div id="projectList"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Get in touch</h2>
+      <p class="lead">Have a small project, or a part-time role that fits? Send me an email and I'll reply.</p>
+      <a href="mailto:owlsmaxy@gmail.com" class="btn">Email me</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&#169; <span id="year"></span> Maxwell. All rights reserved.</p>
+  </footer>
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
